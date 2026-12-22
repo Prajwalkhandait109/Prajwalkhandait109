@@ -1,26 +1,42 @@
-# Hi, I’m Prajwal Khandait
+<img src="./profile.svg" alt="Prajwal Khandait — Python Backend and Computer Vision" width="100%">
 
-I build Python APIs and computer vision systems. I’m a Software Developer Intern at IAM Pvt. Ltd. and a 2026 Computer Science and Engineering graduate specializing in AI and machine learning.
+<p align="center">
+  <a href="https://portfolio-pjk7pd.amplify.app/portfolio/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://portfolio-pjk7pd.amplify.app/Prajwal_Khandait_Resume.pdf"><strong>Résumé ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/prajwal-khandait-03a1a2256/"><strong>LinkedIn ↗</strong></a>
+</p>
 
-I’m looking for full-time backend or applied AI roles in India.
+I’m Prajwal, a **Software Developer Intern at IAM Pvt. Ltd.** I build Python APIs and computer vision systems, from face recognition services to people counters that run on a Raspberry Pi.
 
-[Portfolio](https://portfolio-pjk7pd.amplify.app/portfolio/) · [LinkedIn](https://www.linkedin.com/in/prajwal-khandait-03a1a2256/)
+I graduated in 2026 with a B.Tech in CSE (AI & ML). I’m **open to full-time backend and applied AI roles in India**.
 
-## Engineering decisions from my internship
+## Engineering highlights
 
-### [How can an app keep working while a model processes an image?](https://portfolio-pjk7pd.amplify.app/work/face-recognition-platform/)
+### [Face AI ↗](https://portfolio-pjk7pd.amplify.app/work/face-recognition-platform/) · Inference without blocking the app
 
-For **Face AI**, I used RabbitMQ to queue inference work and callbacks to return results. Each search only compares faces enrolled by the requesting organization. Model inference averaged 0.79 seconds, excluding queue time and callback delivery.
+I used RabbitMQ to queue image processing jobs so the app could continue while a worker checked for a match. The worker searched only the requesting organization’s enrolled faces and returned the result by callback.
 
-### [What happens to a recording when network storage goes offline?](https://portfolio-pjk7pd.amplify.app/work/video-evidence-capture/)
+Model inference averaged **0.79 seconds**, excluding time in the queue and callback delivery.
 
-**Order Recorder** can save footage locally while space is available and sync it when storage reconnects. The system handled 200+ recordings per day across 20+ installations.
+### [Order Recorder ↗](https://portfolio-pjk7pd.amplify.app/work/video-evidence-capture/) · Recording through storage outages
 
-### [How much computer vision can run on a Raspberry Pi 4?](https://portfolio-pjk7pd.amplify.app/work/edge-video-analytics/)
+When network storage went offline, the recorder saved footage locally while disk space was available. It synced the files when the connection returned.
 
-For **AI Gateway**, I ran YOLOv8 with ONNX Runtime on the Pi’s CPU at 7–9 FPS using 256 × 256 inputs. I tracked people across frames and added a margin around the counting line to reduce duplicate counts when someone stopped near it.
+The system handled **200+ daily recordings** across **20+ installations**.
+
+### [AI Gateway ↗](https://portfolio-pjk7pd.amplify.app/work/edge-video-analytics/) · Counting people on a Raspberry Pi
+
+I tracked people across frames and added a margin around the counting line to reduce double counts when someone paused near it.
+
+YOLOv8 ran at **7–9 FPS** on a Raspberry Pi 4 CPU with ONNX Runtime and 256 × 256 inputs.
+
+## Tools I work with
+
+**Backend** &nbsp; `Python` `FastAPI` `PostgreSQL` `RabbitMQ` `Redis`<br>
+**Vision** &nbsp; `OpenCV` `YOLOv8` `ONNX Runtime` `FFmpeg`<br>
+**Infrastructure** &nbsp; `Docker` `Linux` `MinIO` `AWS Amplify`
 
 ## Personal projects
 
-- [Portfolio](https://github.com/Prajwalkhandait109/Portfolio) — My Next.js site with diagrams and case studies, hosted on AWS Amplify.
-- [Diabetic retinopathy detection](https://github.com/Prajwalkhandait109/Diabetic_Retinopathy_detection) — A computer vision project exploring retinal image classification.
+- **[Portfolio](https://github.com/Prajwalkhandait109/Portfolio)** · Next.js site with architecture diagrams and case studies, hosted on AWS Amplify.
+- **[Diabetic retinopathy detection](https://github.com/Prajwalkhandait109/Diabetic_Retinopathy_detection)** · An academic project exploring retinal image classification.
