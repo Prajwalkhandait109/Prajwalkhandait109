@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 20" width="960" height="20">
+  <defs>
+    <linearGradient id="prism">
+      <stop stop-color="#496bfd"/><stop offset=".18" stop-color="#1ed2ff"/>
+      <stop offset=".34" stop-color="#65f6c8"/><stop offset=".49" stop-color="#f4e16b"/>
+      <stop offset=".64" stop-color="#fd798b"/><stop offset=".81" stop-color="#e55cf8"/>
+      <stop offset="1" stop-color="#496bfd"/>
+    </linearGradient>
+  </defs>
+  <rect y="9" width="960" height="2" rx="1" fill="url(#prism)"/>
+</svg>

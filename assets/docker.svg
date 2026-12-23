@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="44" viewBox="0 0 136 44" role="img" aria-label="Docker">
+  <title>Docker</title>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#242938"/><stop offset="1" stop-color="#151925"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="134" height="38" rx="7" fill="url(#bg)" stroke="#353b50"/>
+  <path d="M8 1H39V39H8Q1 39 1 32V8Q1 1 8 1Z" fill="#106dc5"/>
+  <path fill="white" d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" transform="translate(9 9) scale(.9167)"/>
+  <text x="87.5" y="25.5" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" fill="#f5f6ff" font-weight="700" font-size="15">Docker</text>
+</svg>

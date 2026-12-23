@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 246" width="380" height="246"
+     role="img" aria-labelledby="title desc" font-family="Arial,Liberation Sans,sans-serif">
+  <title id="title">Most used languages</title>
+  <desc id="desc">Python 7, Jupyter Notebook 3, HTML 2, JavaScript 2, TypeScript 2</desc>
+  <rect x="1" y="1" width="378" height="240" rx="15" fill="#101126" stroke="#424566"/>
+  <text x="22" y="36" font-size="21" fill="#ff69aa" font-weight="700" text-anchor="start">Most used languages</text>
+  <path d="M22 53H358M22 202H358" stroke="#2c304c"/>
+  <text x="83" y="129" font-size="28" fill="#f1f4ff" font-weight="700" text-anchor="middle">16</text>
+  <text x="83" y="146" font-size="13" fill="#a6b3d1" font-weight="500" text-anchor="middle">repos</text>
+  <circle cx="83" cy="128" r="52" fill="none" stroke="#5fe8de" stroke-width="13" stroke-dasharray="139.942 326.726" stroke-dashoffset="0.000" transform="rotate(-90 83 128)"/>
+  <circle cx="166" cy="76" r="4.5" fill="#5fe8de"/>
+  <text x="179" y="81" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">Python</text>
+  <text x="355" y="81" font-size="15" fill="#5fe8de" font-weight="700" text-anchor="end">7</text>
+  <circle cx="83" cy="128" r="52" fill="none" stroke="#ff689e" stroke-width="13" stroke-dasharray="58.261 326.726" stroke-dashoffset="-142.942" transform="rotate(-90 83 128)"/>
+  <circle cx="166" cy="102" r="4.5" fill="#ff689e"/>
+  <text x="179" y="107" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">Jupyter Notebook</text>
+  <text x="355" y="107" font-size="15" fill="#ff689e" font-weight="700" text-anchor="end">3</text>
+  <circle cx="83" cy="128" r="52" fill="none" stroke="#ac94ff" stroke-width="13" stroke-dasharray="37.841 326.726" stroke-dashoffset="-204.204" transform="rotate(-90 83 128)"/>
+  <circle cx="166" cy="128" r="4.5" fill="#ac94ff"/>
+  <text x="179" y="133" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">HTML</text>
+  <text x="355" y="133" font-size="15" fill="#ac94ff" font-weight="700" text-anchor="end">2</text>
+  <circle cx="83" cy="128" r="52" fill="none" stroke="#ffc36a" stroke-width="13" stroke-dasharray="37.841 326.726" stroke-dashoffset="-245.044" transform="rotate(-90 83 128)"/>
+  <circle cx="166" cy="154" r="4.5" fill="#ffc36a"/>
+  <text x="179" y="159" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">JavaScript</text>
+  <text x="355" y="159" font-size="15" fill="#ffc36a" font-weight="700" text-anchor="end">2</text>
+  <circle cx="83" cy="128" r="52" fill="none" stroke="#68aaff" stroke-width="13" stroke-dasharray="37.841 326.726" stroke-dashoffset="-285.885" transform="rotate(-90 83 128)"/>
+  <circle cx="166" cy="180" r="4.5" fill="#68aaff"/>
+  <text x="179" y="185" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">TypeScript</text>
+  <text x="355" y="185" font-size="15" fill="#68aaff" font-weight="700" text-anchor="end">2</text>
+  <text x="22" y="226" font-size="13" fill="#a6b3d1" font-weight="500" text-anchor="start">Primary language per public repo  ·  No forks</text>
+</svg>
