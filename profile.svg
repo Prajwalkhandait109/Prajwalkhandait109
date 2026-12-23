@@ -3,12 +3,12 @@
   <desc id="desc">A stack of image-processing layers with a focus reticle, connected by circuit traces.</desc>
   <defs>
     <linearGradient id="night" x2="1" y2=".2">
-      <stop stop-color="#081225"/><stop offset=".55" stop-color="#0b1a37"/><stop offset="1" stop-color="#112961"/>
+      <stop stop-color="#0c0d21"/><stop offset=".55" stop-color="#10142d"/><stop offset="1" stop-color="#26144e"/>
     </linearGradient>
     <linearGradient id="surface" x2=".8" y2="1">
-      <stop stop-color="#488aff"/><stop offset=".5" stop-color="#2158e9"/><stop offset="1" stop-color="#10358e"/>
+      <stop stop-color="#ff65c7"/><stop offset=".5" stop-color="#a23bd1"/><stop offset="1" stop-color="#5032c1"/>
     </linearGradient>
-    <linearGradient id="rim"><stop stop-color="#568eff"/><stop offset=".52" stop-color="#c4f6ff"/><stop offset="1" stop-color="#5695ff"/></linearGradient>
+    <linearGradient id="rim"><stop stop-color="#85dcff"/><stop offset=".52" stop-color="#c4f6ff"/><stop offset="1" stop-color="#5695ff"/></linearGradient>
     <radialGradient id="light"><stop stop-color="#195eff" stop-opacity=".65"/><stop offset="1" stop-color="#134aff" stop-opacity="0"/></radialGradient>
     <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#a6c8ff" opacity=".25"/></pattern>
     <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".65" stop-color="#fff"/></linearGradient>
@@ -20,30 +20,29 @@
     <rect width="960" height="228" fill="url(#night)"/>
     <rect width="960" height="228" fill="url(#dots)" mask="url(#mesh)"/>
     <ellipse cx="772" cy="124" rx="230" ry="165" fill="url(#light)"/>
-    <g fill="none" stroke="#598eff" stroke-width="1.4">
+    <g fill="none" stroke="#5d8cbf" stroke-width="1.4">
       <path d="M542 166H600L694 119M580 78H621L703 119M796 146L906 91H960M833 127L902 162H960M817 79L897 39H960M589 228L741 152" opacity=".7"/>
       <path d="M658 75V154M882 75V154M770 114V202" stroke-dasharray="3 4"/>
     </g>
-    <g fill="#9edfff">
+    <g fill="#86f4ed">
       <circle cx="542" cy="166" r="3"/><circle cx="580" cy="78" r="3"/><circle cx="906" cy="91" r="3"/>
       <circle cx="902" cy="162" r="3"/><circle cx="897" cy="39" r="3"/><circle cx="647" cy="199" r="3"/>
     </g>
     <g transform="translate(770 76)" stroke-width="2" stroke="url(#rim)">
-      <use xlink:href="#layer" y="77" fill="#10265c"/>
-      <use xlink:href="#layer" y="70" fill="#1746cb"/>
+      <use xlink:href="#layer" y="77" fill="#2d145a"/>
+      <use xlink:href="#layer" y="70" fill="#5c25a9"/>
       <use xlink:href="#layer" y="43" fill="#0c2e98"/>
-      <use xlink:href="#layer" y="36" fill="#2265fc"/>
+      <use xlink:href="#layer" y="36" fill="#2cabe0"/>
       <use xlink:href="#layer" y="8" fill="#102a84"/>
       <use xlink:href="#layer" fill="url(#surface)"/>
-      <g transform="matrix(1 .5 -1 .5 0 0)" stroke="#effbff" fill="none" stroke-width="4" stroke-linecap="round">
+      <g transform="matrix(1 .5 -1 .5 0 0)" stroke="#fff4fa" fill="none" stroke-width="4" stroke-linecap="round">
         <path d="M-30 -16V-30H-16M16 -30H30V-16M30 16V30H16M-16 30H-30V16"/>
         <circle r="19"/><circle r="7" fill="#f3ffff" stroke="none"/>
       </g>
     </g>
     <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
       <text x="44" y="108" fill="#ffffff" font-weight="700" font-size="60" letter-spacing="-2">Prajwal Khandait</text>
-      <text x="47" y="156" fill="#bdd7ff" font-size="30" font-weight="500">Python Backend <tspan fill="#71d5ff"> / </tspan> Computer Vision</text>
+      <text x="47" y="156" fill="#a0eeed" font-size="30" font-weight="500">Python Backend <tspan fill="#ff61bb"> / </tspan> Computer Vision</text>
     </g>
   </g>
 </svg>
-
