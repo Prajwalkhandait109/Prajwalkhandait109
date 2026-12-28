@@ -15,7 +15,7 @@ I built the video capture workflow for [Order Recorder](#order-recorder), which 
 
 I’m a Software Developer Intern at IAM Pvt. Ltd., where I build Python APIs and deploy computer vision models. I graduated in June 2026 with a B.Tech in CSE (AI & ML).
 
-**Open to full-time backend and applied AI roles in India.** [Get&nbsp;in&nbsp;touch](https://portfolio-pjk7pd.amplify.app/portfolio/#contact)
+**Open to full-time backend and applied AI roles.** [Get&nbsp;in&nbsp;touch](https://portfolio-pjk7pd.amplify.app/portfolio/#contact)
 
 ## Engineering highlights
 
