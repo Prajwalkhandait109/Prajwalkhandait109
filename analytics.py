@@ -3,7 +3,6 @@ from collections import Counter
 from datetime import datetime, timezone
 from html import escape
 import json
-from math import pi
 import os
 from pathlib import Path
 from urllib.parse import urlencode
@@ -12,7 +11,10 @@ from xml.etree import ElementTree
 
 USER = "Prajwalkhandait109"
 ASSETS = Path(__file__).resolve().parent / "assets"
-PALETTE = ["#5fe8de", "#ff689e", "#ac94ff", "#ffc36a", "#68aaff", "#9bacbf"]
+TEXT = "#eff4f8"
+SECONDARY = "#c5d2df"
+MUTED = "#9aacbe"
+ACCENT = "#92bde0"
 
 
 def api(path, **params):
@@ -46,33 +48,47 @@ def public_repos():
         page += 1
 
 
-def label(x, y, text, size=15, color="#d9dff9", weight=500, anchor="start"):
+def label(x, y, text, size=15, color=SECONDARY, weight=400, anchor="start"):
     return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" '
             f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(text))}</text>')
 
 
 def card(title, content, footer, description):
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 246" width="380" height="246"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 252" width="380" height="252"
      role="img" aria-labelledby="title desc" font-family="Arial,Liberation Sans,sans-serif">
   <title id="title">{escape(title)}</title>
   <desc id="desc">{escape(description)}</desc>
-  <rect x="1" y="1" width="378" height="240" rx="15" fill="#101126" stroke="#424566"/>
-  {label(22, 36, title, 21, "#ff69aa", 700)}
-  <path d="M22 53H358M22 202H358" stroke="#2c304c"/>
+  <rect x="1" y="1" width="378" height="245" rx="10" fill="#111b26" stroke="#304051"/>
+  {label(22, 35, title, 19, TEXT, 700)}
+  <path d="M22 52H358M22 207H358" stroke="#304051"/>
   {content}
-  {label(22, 226, footer, 13, "#a6b3d1")}
+  {label(22, 231, footer, 13, MUTED)}
 </svg>
 """
 
 
 def stats_card(rows, date):
+    icons = {
+        "Public repositories": "M3 13V3Q3 1 5 1H14V12H5Q3 12 3 14T5 16H14V12M6 4V9",
+        "Public commits": "M1 8H5M11 8H15M5 8a3 3 0 1 0 6 0a3 3 0 1 0-6 0",
+        "Pull requests opened": ("M3 5V15M1 3a2 2 0 1 0 4 0a2 2 0 1 0-4 0"
+                                 "M13 11V6Q13 3 10 3H8M10 1L8 3L10 5"
+                                 "M11 13a2 2 0 1 0 4 0a2 2 0 1 0-4 0"),
+        "Issues opened": "M1 8a7 7 0 1 0 14 0a7 7 0 1 0-14 0M7 8a1 1 0 1 0 2 0a1 1 0 1 0-2 0",
+        "Forks received": ("M3 5V6Q3 8 5 8H11Q13 8 13 6V5M8 8V11"
+                           "M1 3a2 2 0 1 0 4 0a2 2 0 1 0-4 0M11 3a2 2 0 1 0 4 0a2 2 0 1 0-4 0"
+                           "M6 13a2 2 0 1 0 4 0a2 2 0 1 0-4 0"),
+    }
     lines = []
-    for index, (name, count) in enumerate(rows):
-        y = 79 + index * 27
-        lines.append(label(22, y, name, 15))
-        lines.append(label(355, y, f"{count:,}", 17, "#75f0e0", 700, "end"))
+    for i, (name, count) in enumerate(rows):
+        y = 78 + i * 28
+        lines.append(f'<path transform="translate(23 {y-13})" d="{icons[name]}" '
+                     f'fill="none" stroke="{ACCENT}" stroke-width="1.4" '
+                     'stroke-linecap="round" stroke-linejoin="round"/>')
+        lines.append(label(51, y, name))
+        lines.append(label(357, y, f"{count:,}", 16, TEXT, 700, "end"))
     description = ", ".join(f"{name} {count}" for name, count in rows)
-    return card("Prajwal’s GitHub stats", "\n  ".join(lines), f"Public activity  ·  {date}", description)
+    return card("Public activity", "\n  ".join(lines), f"Updated {date}", description)
 
 
 def languages_card(repos):
@@ -83,25 +99,19 @@ def languages_card(repos):
     groups = sorted(counts.items(), key=lambda pair: (-pair[1], pair[0]))
     if len(groups) > 5:
         groups = groups[:4] + [("Other", sum(count for _, count in groups[4:]))]
-    circumference = 2 * pi * 52
-    offset = 0
-    lines = [label(83, 129, total, 28, "#f1f4ff", 700, "middle"),
-             label(83, 146, "repos", 13, "#a6b3d1", 500, "middle")]
+    maximum = max(count for _, count in groups)
+    lines = []
     for i, (name, count) in enumerate(groups):
-        color = PALETTE[i]
-        length = count / total * circumference
-        gap = min(3, length / 5) if len(groups) > 1 else 0
-        lines.append(f'<circle cx="83" cy="128" r="52" fill="none" stroke="{color}" '
-                     f'stroke-width="13" stroke-dasharray="{length-gap:.3f} {circumference:.3f}" '
-                     f'stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 83 128)"/>')
-        offset += length
-        y = 133 + 26 * i - (len(groups) - 1) * 13
-        lines.append(f'<circle cx="166" cy="{y-5}" r="4.5" fill="{color}"/>')
-        lines.append(label(179, y, name, 14 if len(name) < 20 else 11))
-        lines.append(label(355, y, count, 15, color, 700, "end"))
+        y = 78 + (5 - len(groups)) * 14 + i * 28
+        short = name if len(name) <= 18 else name[:16] + "…"
+        lines.append(label(22, y, short, 14 if len(short) > 14 else 15))
+        lines.append(f'<rect x="164" y="{y-9}" width="150" height="7" rx="3.5" fill="#2a3a4a"/>')
+        lines.append(f'<rect x="164" y="{y-9}" width="{150*count/maximum:.2f}" '
+                     f'height="7" rx="3.5" fill="{ACCENT}"/>')
+        lines.append(label(357, y, count, 16, TEXT, 700, "end"))
     description = ", ".join(f"{name} {count}" for name, count in groups)
-    return card("Most used languages", "\n  ".join(lines),
-                "Primary language per public repo  ·  No forks", description)
+    return card("Primary languages", "\n  ".join(lines),
+                f"{total} public repositories with a language · No forks", description)
 
 
 def main():

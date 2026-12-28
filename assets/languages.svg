@@ -1,31 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 246" width="380" height="246"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 252" width="380" height="252"
      role="img" aria-labelledby="title desc" font-family="Arial,Liberation Sans,sans-serif">
-  <title id="title">Most used languages</title>
-  <desc id="desc">Python 8, Jupyter Notebook 3, HTML 2, JavaScript 2, TypeScript 2</desc>
-  <rect x="1" y="1" width="378" height="240" rx="15" fill="#101126" stroke="#424566"/>
-  <text x="22" y="36" font-size="21" fill="#ff69aa" font-weight="700" text-anchor="start">Most used languages</text>
-  <path d="M22 53H358M22 202H358" stroke="#2c304c"/>
-  <text x="83" y="129" font-size="28" fill="#f1f4ff" font-weight="700" text-anchor="middle">17</text>
-  <text x="83" y="146" font-size="13" fill="#a6b3d1" font-weight="500" text-anchor="middle">repos</text>
-  <circle cx="83" cy="128" r="52" fill="none" stroke="#5fe8de" stroke-width="13" stroke-dasharray="150.753 326.726" stroke-dashoffset="0.000" transform="rotate(-90 83 128)"/>
-  <circle cx="166" cy="76" r="4.5" fill="#5fe8de"/>
-  <text x="179" y="81" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">Python</text>
-  <text x="355" y="81" font-size="15" fill="#5fe8de" font-weight="700" text-anchor="end">8</text>
-  <circle cx="83" cy="128" r="52" fill="none" stroke="#ff689e" stroke-width="13" stroke-dasharray="54.657 326.726" stroke-dashoffset="-153.753" transform="rotate(-90 83 128)"/>
-  <circle cx="166" cy="102" r="4.5" fill="#ff689e"/>
-  <text x="179" y="107" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">Jupyter Notebook</text>
-  <text x="355" y="107" font-size="15" fill="#ff689e" font-weight="700" text-anchor="end">3</text>
-  <circle cx="83" cy="128" r="52" fill="none" stroke="#ac94ff" stroke-width="13" stroke-dasharray="35.438 326.726" stroke-dashoffset="-211.411" transform="rotate(-90 83 128)"/>
-  <circle cx="166" cy="128" r="4.5" fill="#ac94ff"/>
-  <text x="179" y="133" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">HTML</text>
-  <text x="355" y="133" font-size="15" fill="#ac94ff" font-weight="700" text-anchor="end">2</text>
-  <circle cx="83" cy="128" r="52" fill="none" stroke="#ffc36a" stroke-width="13" stroke-dasharray="35.438 326.726" stroke-dashoffset="-249.849" transform="rotate(-90 83 128)"/>
-  <circle cx="166" cy="154" r="4.5" fill="#ffc36a"/>
-  <text x="179" y="159" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">JavaScript</text>
-  <text x="355" y="159" font-size="15" fill="#ffc36a" font-weight="700" text-anchor="end">2</text>
-  <circle cx="83" cy="128" r="52" fill="none" stroke="#68aaff" stroke-width="13" stroke-dasharray="35.438 326.726" stroke-dashoffset="-288.287" transform="rotate(-90 83 128)"/>
-  <circle cx="166" cy="180" r="4.5" fill="#68aaff"/>
-  <text x="179" y="185" font-size="14" fill="#d9dff9" font-weight="500" text-anchor="start">TypeScript</text>
-  <text x="355" y="185" font-size="15" fill="#68aaff" font-weight="700" text-anchor="end">2</text>
-  <text x="22" y="226" font-size="13" fill="#a6b3d1" font-weight="500" text-anchor="start">Primary language per public repo  ·  No forks</text>
+  <title id="title">Primary languages</title>
+  <desc id="desc">Python 11, HTML 3, JavaScript 3, Jupyter Notebook 3, TypeScript 2</desc>
+  <rect x="1" y="1" width="378" height="245" rx="10" fill="#111b26" stroke="#304051"/>
+  <text x="22" y="35" font-size="19" fill="#eff4f8" font-weight="700" text-anchor="start">Primary languages</text>
+  <path d="M22 52H358M22 207H358" stroke="#304051"/>
+  <text x="22" y="78" font-size="15" fill="#c5d2df" font-weight="400" text-anchor="start">Python</text>
+  <rect x="164" y="69" width="150" height="7" rx="3.5" fill="#2a3a4a"/>
+  <rect x="164" y="69" width="150.00" height="7" rx="3.5" fill="#92bde0"/>
+  <text x="357" y="78" font-size="16" fill="#eff4f8" font-weight="700" text-anchor="end">11</text>
+  <text x="22" y="106" font-size="15" fill="#c5d2df" font-weight="400" text-anchor="start">HTML</text>
+  <rect x="164" y="97" width="150" height="7" rx="3.5" fill="#2a3a4a"/>
+  <rect x="164" y="97" width="40.91" height="7" rx="3.5" fill="#92bde0"/>
+  <text x="357" y="106" font-size="16" fill="#eff4f8" font-weight="700" text-anchor="end">3</text>
+  <text x="22" y="134" font-size="15" fill="#c5d2df" font-weight="400" text-anchor="start">JavaScript</text>
+  <rect x="164" y="125" width="150" height="7" rx="3.5" fill="#2a3a4a"/>
+  <rect x="164" y="125" width="40.91" height="7" rx="3.5" fill="#92bde0"/>
+  <text x="357" y="134" font-size="16" fill="#eff4f8" font-weight="700" text-anchor="end">3</text>
+  <text x="22" y="162" font-size="14" fill="#c5d2df" font-weight="400" text-anchor="start">Jupyter Notebook</text>
+  <rect x="164" y="153" width="150" height="7" rx="3.5" fill="#2a3a4a"/>
+  <rect x="164" y="153" width="40.91" height="7" rx="3.5" fill="#92bde0"/>
+  <text x="357" y="162" font-size="16" fill="#eff4f8" font-weight="700" text-anchor="end">3</text>
+  <text x="22" y="190" font-size="15" fill="#c5d2df" font-weight="400" text-anchor="start">TypeScript</text>
+  <rect x="164" y="181" width="150" height="7" rx="3.5" fill="#2a3a4a"/>
+  <rect x="164" y="181" width="27.27" height="7" rx="3.5" fill="#92bde0"/>
+  <text x="357" y="190" font-size="16" fill="#eff4f8" font-weight="700" text-anchor="end">2</text>
+  <text x="22" y="231" font-size="13" fill="#9aacbe" font-weight="400" text-anchor="start">22 public repositories with a language · No forks</text>
 </svg>
