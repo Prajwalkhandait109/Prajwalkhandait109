@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="690" height="236" viewBox="0 0 690 236" role="img" aria-labelledby="title desc">
+  <title id="title">Prajwal Khandait — Software Engineer</title>
+  <desc id="desc">Python backend and applied AI. Light converges on an image sensor through a series of camera lenses.</desc>
+  
+  <defs>
+    <linearGradient id="barrel" x2="0" y2="1">
+      <stop stop-color="#3e5871"/><stop offset=".08" stop-color="#162e46"/>
+      <stop offset=".25" stop-color="#48657c"/><stop offset=".5" stop-color="#19334a"/>
+      <stop offset=".83" stop-color="#0a1522"/><stop offset="1" stop-color="#37536a"/>
+    </linearGradient>
+    <linearGradient id="coating" x1=".1" y1="0" x2=".88" y2=".92">
+      <stop stop-color="#a4dcff"/><stop offset=".18" stop-color="#4389bf"/>
+      <stop offset=".46" stop-color="#183b60"/><stop offset=".78" stop-color="#0e2135"/>
+      <stop offset="1" stop-color="#427faa"/>
+    </linearGradient>
+    <radialGradient id="glass">
+      <stop stop-color="#0a1220"/><stop offset=".55" stop-color="#10273f"/>
+      <stop offset=".9" stop-color="#2a608a"/><stop offset="1" stop-color="#182e44"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r=".9" fill="#354454"/>
+    </pattern>
+    <pattern id="array" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 4V0H4" stroke="#a8d4f5" stroke-width="1" fill="none"/>
+    </pattern>
+    <g id="element" stroke="#83a5c3" stroke-width="1.2">
+      <path d="M0-89H14A42 89 0 0 1 14 89H0Z" fill="url(#barrel)"/>
+      <ellipse rx="42" ry="89" fill="#122234"/>
+      <ellipse rx="36" ry="77" fill="#08192a" stroke="#426787"/>
+      <ellipse rx="31" ry="69" fill="url(#coating)" stroke="#a9dfff"/>
+      <ellipse rx="24" ry="58" fill="url(#glass)" stroke="#4286bb"/>
+      <path d="M-27 -9Q-22 -56 -5 -60" stroke="#c8ecff" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="optics" transform="rotate(-10)" stroke-linejoin="round">
+      <path d="M-244 0H223" fill="none" stroke="#517e9e" stroke-dasharray="8 5"/>
+      <g transform="translate(157)" stroke="#8aa8bf" stroke-width="1.2">
+        <path d="M-23-60L34-45V61L-23 46Z" fill="url(#barrel)"/>
+        <path d="M-30-60L27-45V61L-30 46Z" fill="#172e42"/>
+        <g fill="#0d1825">
+          <ellipse cx="-24" cy="-51" rx="2.2" ry="3.5"/><ellipse cx="-24" cy="39" rx="2.2" ry="3.5"/>
+          <ellipse cx="21" cy="-38" rx="2.2" ry="3.5"/><ellipse cx="21" cy="52" rx="2.2" ry="3.5"/>
+        </g>
+        <path d="M-14 -34h-7M14 -27h7M-14 -25h-7M14 -18h7M-14 -16h-7M14 -9h7M-14 -7h-7M14 0h7M-14 2h-7M14 9h7M-14 11h-7M14 18h7M-14 20h-7M14 27h7M-14 29h-7M14 36h7" stroke="#8ba6b8" stroke-width="2.6"/>
+        <path d="M-15-43L15-35V43L-15 35Z" fill="#091a2a"/>
+        <path d="M-12-37L12-30V37L-12 30Z" fill="url(#coating)"/>
+        <path d="M-12-37L12-30V37L-12 30Z" fill="url(#array)" stroke="none"/>
+      </g>
+      <path d="M-104-54L-17-38L65-28L157 0L65 28L-17 38L-104 54Z" fill="#6dbcf3" opacity=".13"/>
+      <g fill="none" stroke="#7fbeeb" stroke-width="1.2">
+        <path d="M-104-54L-17-38L65-28L157 0L65 28L-17 38L-104 54"/>
+        <path d="M-104-22L-17-17L65-12L157 0L65 12L-17 17L-104 22" opacity=".72"/>
+      </g>
+      <circle cx="157" r="3" fill="#b3e7ff"/>
+      <use xlink:href="#element" transform="translate(61) scale(.52)"/>
+      <use xlink:href="#element" transform="translate(-23) scale(.73)"/>
+      <g transform="translate(-140)">
+        <path d="M18-89H42A42 89 0 0 1 42 89H18Z" fill="url(#barrel)" stroke="#819db6"/>
+        <path d="M5.26 -88.30h16M10.44 -86.20h16M15.46 -82.75h16M20.23 -77.99h16M24.69 -72.00h16M28.75 -64.88h16M32.36 -56.73h16M35.46 -47.69h16M38.00 -37.89h16M39.94 -27.50h16M41.26 -16.68h16M41.92 -5.59h16M41.92 5.59h16M41.26 16.68h16M39.94 27.50h16M38.00 37.89h16M35.46 47.69h16M32.36 56.73h16M28.75 64.88h16M24.69 72.00h16M20.23 77.99h16M15.46 82.75h16M10.44 86.20h16M5.26 88.30h16" transform="translate(19)" fill="none" stroke="#0c1c2c" stroke-width="2.5"/>
+        <path d="M37-89A42 89 0 0 1 37 89" fill="none" stroke="#82bae0" stroke-width="2"/>
+        <use xlink:href="#element"/>
+        <g transform="scale(.472 1)" stroke="#a4c2dc" stroke-width="1.6" opacity=".8"><path d="M0 -83v7" transform="rotate(0)"/><path d="M0 -83v3.5" transform="rotate(6)"/><path d="M0 -83v3.5" transform="rotate(12)"/><path d="M0 -83v3.5" transform="rotate(18)"/><path d="M0 -83v3.5" transform="rotate(24)"/><path d="M0 -83v7" transform="rotate(30)"/><path d="M0 -83v3.5" transform="rotate(36)"/><path d="M0 -83v3.5" transform="rotate(42)"/><path d="M0 -83v3.5" transform="rotate(48)"/><path d="M0 -83v3.5" transform="rotate(54)"/><path d="M0 -83v7" transform="rotate(60)"/><path d="M0 -83v3.5" transform="rotate(66)"/><path d="M0 -83v3.5" transform="rotate(72)"/><path d="M0 -83v3.5" transform="rotate(78)"/><path d="M0 -83v3.5" transform="rotate(84)"/><path d="M0 -83v7" transform="rotate(90)"/><path d="M0 -83v3.5" transform="rotate(96)"/><path d="M0 -83v3.5" transform="rotate(102)"/><path d="M0 -83v3.5" transform="rotate(108)"/><path d="M0 -83v3.5" transform="rotate(114)"/><path d="M0 -83v7" transform="rotate(120)"/><path d="M0 -83v3.5" transform="rotate(126)"/><path d="M0 -83v3.5" transform="rotate(132)"/><path d="M0 -83v3.5" transform="rotate(138)"/><path d="M0 -83v3.5" transform="rotate(144)"/><path d="M0 -83v7" transform="rotate(150)"/><path d="M0 -83v3.5" transform="rotate(156)"/><path d="M0 -83v3.5" transform="rotate(162)"/><path d="M0 -83v3.5" transform="rotate(168)"/><path d="M0 -83v3.5" transform="rotate(174)"/><path d="M0 -83v7" transform="rotate(180)"/><path d="M0 -83v3.5" transform="rotate(186)"/><path d="M0 -83v3.5" transform="rotate(192)"/><path d="M0 -83v3.5" transform="rotate(198)"/><path d="M0 -83v3.5" transform="rotate(204)"/><path d="M0 -83v7" transform="rotate(210)"/><path d="M0 -83v3.5" transform="rotate(216)"/><path d="M0 -83v3.5" transform="rotate(222)"/><path d="M0 -83v3.5" transform="rotate(228)"/><path d="M0 -83v3.5" transform="rotate(234)"/><path d="M0 -83v7" transform="rotate(240)"/><path d="M0 -83v3.5" transform="rotate(246)"/><path d="M0 -83v3.5" transform="rotate(252)"/><path d="M0 -83v3.5" transform="rotate(258)"/><path d="M0 -83v3.5" transform="rotate(264)"/><path d="M0 -83v7" transform="rotate(270)"/><path d="M0 -83v3.5" transform="rotate(276)"/><path d="M0 -83v3.5" transform="rotate(282)"/><path d="M0 -83v3.5" transform="rotate(288)"/><path d="M0 -83v3.5" transform="rotate(294)"/><path d="M0 -83v7" transform="rotate(300)"/><path d="M0 -83v3.5" transform="rotate(306)"/><path d="M0 -83v3.5" transform="rotate(312)"/><path d="M0 -83v3.5" transform="rotate(318)"/><path d="M0 -83v3.5" transform="rotate(324)"/><path d="M0 -83v7" transform="rotate(330)"/><path d="M0 -83v3.5" transform="rotate(336)"/><path d="M0 -83v3.5" transform="rotate(342)"/><path d="M0 -83v3.5" transform="rotate(348)"/><path d="M0 -83v3.5" transform="rotate(354)"/></g>
+        <ellipse rx="19" ry="46" fill="#0e2136" stroke="#659ac4"/>
+        <ellipse rx="14" ry="36" fill="url(#coating)" stroke="#88bfe7"/>
+        <ellipse rx="10" ry="27" fill="#081523" stroke="#b4dffc"/>
+        <ellipse cx="-5" cy="-13" rx="2" ry="5" fill="#9ad1f5"/>
+      </g>
+      <path d="M-238-46h116M-238 46h116M-238 0h116" stroke="#a1d2f4" stroke-width="1.25"/>
+      <g fill="#c7e9ff"><circle cx="-122" cy="-46" r="2.5"/><circle cx="-122" r="2.5"/><circle cx="-122" cy="46" r="2.5"/></g>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="688" height="234" rx="15" fill="#0f1b28" stroke="#2b4054" stroke-width="2"/>
+  <path d="M432 12H678V224H432Z" fill="url(#dots)"/>
+  <g transform="translate(32 63)" font-family="Arial, Liberation Sans, sans-serif">
+    <path d="M0-6h30" stroke="#84c6ff" stroke-width="3"/>
+    <text x="44" y="0" font-size="18" fill="#99c8ef" font-weight="700" letter-spacing="2.8">SOFTWARE ENGINEER</text>
+    <text x="-3" y="65" fill="#f6f8fb" font-weight="700" font-size="51" letter-spacing="-2">Prajwal Khandait</text>
+    <text x="0" y="112" font-size="27" fill="#bed0e0">Python Backend <tspan fill="#79bae9">/</tspan> Applied AI</text>
+  </g>
+  <use xlink:href="#optics" transform="translate(554 118) scale(.535)"/>
+</svg>

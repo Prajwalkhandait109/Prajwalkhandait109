@@ -99,19 +99,20 @@ def languages_card(repos):
     groups = sorted(counts.items(), key=lambda pair: (-pair[1], pair[0]))
     if len(groups) > 5:
         groups = groups[:4] + [("Other", sum(count for _, count in groups[4:]))]
-    maximum = max(count for _, count in groups)
     lines = []
     for i, (name, count) in enumerate(groups):
         y = 78 + (5 - len(groups)) * 14 + i * 28
-        short = name if len(name) <= 18 else name[:16] + "…"
+        short = name if len(name) <= 16 else name[:14] + "…"
         lines.append(label(22, y, short, 14 if len(short) > 14 else 15))
-        lines.append(f'<rect x="164" y="{y-9}" width="150" height="7" rx="3.5" fill="#2a3a4a"/>')
-        lines.append(f'<rect x="164" y="{y-9}" width="{150*count/maximum:.2f}" '
+        share = count / total
+        lines.append(f'<rect x="158" y="{y-9}" width="111" height="7" rx="3.5" fill="#2a3a4a"/>')
+        lines.append(f'<rect x="158" y="{y-9}" width="{111*share:.2f}" '
                      f'height="7" rx="3.5" fill="{ACCENT}"/>')
-        lines.append(label(357, y, count, 16, TEXT, 700, "end"))
+        lines.append(label(301, y, count, 15, SECONDARY, 400, "end"))
+        lines.append(label(358, y, f"{share:.1%}", 15, TEXT, 700, "end"))
     description = ", ".join(f"{name} {count}" for name, count in groups)
     return card("Primary languages", "\n  ".join(lines),
-                f"{total} public repositories with a language · No forks", description)
+                f"{total} classified public repositories · Excludes forks", description)
 
 
 def main():
