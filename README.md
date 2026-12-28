@@ -11,9 +11,11 @@
   <a href="https://www.linkedin.com/in/prajwal-khandait-03a1a2256/"><strong>LinkedIn</strong></a>
 </p>
 
-I’m a **Software Developer Intern at IAM Pvt. Ltd.** I build Python APIs and deploy computer vision models on Linux servers and Raspberry Pi devices.
+I built the video capture workflow for [Order Recorder](#order-recorder), which handles **200+ recordings a day across 20+&nbsp;installations**.
 
-I graduated in June 2026 with a B.Tech in CSE (AI & ML). I’m **open to full-time backend and applied AI roles in India**. [Get&nbsp;in&nbsp;touch](https://portfolio-pjk7pd.amplify.app/portfolio/#contact)
+I’m a Software Developer Intern at IAM Pvt. Ltd., where I build Python APIs and deploy computer vision models. I graduated in June 2026 with a B.Tech in CSE (AI & ML).
+
+**Open to full-time backend and applied AI roles in India.** [Get&nbsp;in&nbsp;touch](https://portfolio-pjk7pd.amplify.app/portfolio/#contact)
 
 ## Engineering highlights
 
@@ -25,15 +27,15 @@ Model inference averaged **0.79 seconds** on an Intel Core i5-14500 CPU. [Simula
 
 ### [Order Recorder](https://portfolio-pjk7pd.amplify.app/work/video-evidence-capture/)
 
-I used FFmpeg and RTSP playback to capture what happened before and after each barcode scan. If network storage goes offline, the recorder saves clips locally and syncs them when the connection returns.
+A barcode scan triggers a clip that starts before the scan itself. I used FFmpeg and RTSP playback to fetch that earlier footage by timestamp.
 
-**200+ daily recordings across 20+ installations.** [Simulate&nbsp;a&nbsp;storage&nbsp;outage](https://portfolio-pjk7pd.amplify.app/work/video-evidence-capture/#try-it)
+During a network storage outage, the recorder saves clips locally while disk space lasts and syncs them when storage returns. [Simulate&nbsp;a&nbsp;storage&nbsp;outage](https://portfolio-pjk7pd.amplify.app/work/video-evidence-capture/#try-it)
 
 ### [Raspberry Pi people counter](https://portfolio-pjk7pd.amplify.app/work/edge-video-analytics/)
 
-When someone paused at the counting line, small shifts in the detection could register as extra crossings. I tracked each person across frames and added a margin on either side of the line.
+At 256 × 256 pixels, YOLOv8 ran at **7–9 frames per second** on a Raspberry Pi 4 CPU with ONNX Runtime. Smaller frames made distant people harder to detect.
 
-YOLOv8 ran at **7–9 FPS on the Pi 4 CPU** with ONNX Runtime at 256 × 256. [Try&nbsp;different&nbsp;frame&nbsp;rates](https://portfolio-pjk7pd.amplify.app/work/edge-video-analytics/#try-it)
+I tracked each person across frames and added a margin around the counting line to reduce double counts when someone paused there. [Try&nbsp;different&nbsp;frame&nbsp;rates](https://portfolio-pjk7pd.amplify.app/work/edge-video-analytics/#try-it)
 
 ## Tools and languages
 
